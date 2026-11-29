@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Carta de Navidad 2026 | Edición Gala Imperial Ultra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       TU PLAYLIST NAVIDEÑA (4 canciones configuradas en script.js)
+       ========================================================= -->
+  <audio id="bgMusic" src="music/navidad.mp3" preload="auto" autoplay muted playsinline></audio>
+
+  <!-- =========================================================
+       ESCENOGRAFÍA NOCTURNA: AURORA, LUNA, TRINEO SVG Y PALACIO ÁRTICO
+       ========================================================= -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="moon-halo"></div>
+    <div class="moon-glow"></div>
+
+    <div class="aurora-wave wave-1"></div>
+    <div class="aurora-wave wave-2"></div>
+    <div class="aurora-wave wave-3"></div>
+
+    <!-- Trineo Real con Santa Claus y Renos Vectoriales -->
+    <div class="santa-sky-track">
+      <svg class="santa-sleigh-svg" viewBox="0 0 360 115" width="305" height="96" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldSleigh" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#b58224"/>
+            <stop offset="50%" stop-color="#fff2c6"/>
+            <stop offset="100%" stop-color="#e5b85c"/>
+          </linearGradient>
+          <linearGradient id="crimsonBody" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e62e3d"/>
+            <stop offset="100%" stop-color="#7a0c14"/>
+          </linearGradient>
+          <filter id="magicGlow" x="-25%" y="-25%" width="150%" height="150%">
+            <feGaussianBlur stdDeviation="2.8" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Estela de polvo mágico dorado -->
+        <g class="magic-dust" filter="url(#magicGlow)">
+          <circle cx="295" cy="78" r="3" fill="#fff2c6"/>
+          <circle cx="315" cy="70" r="2.4" fill="#e5b85c"/>
+          <circle cx="332" cy="82" r="3.6" fill="#fff"/>
+          <circle cx="348" cy="74" r="2.2" fill="#e5b85c"/>
+          <path d="M 275 82 Q 315 65 355 78" stroke="url(#goldSleigh)" stroke-width="2" stroke-dasharray="4 5" fill="none" opacity="0.9"/>
+        </g>
+
+        <!-- RENO 1 (Líder - Rodolfo con nariz roja brillante) -->
+        <g class="reindeer reindeer-lead" transform="translate(38, 36)">
+          <path d="M12 28 L4 42 M18 28 L16 44 M34 28 L38 43 M40 28 L48 40" stroke="#c89d66" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="26" cy="22" rx="16" ry="8" fill="#d4a36a"/>
+          <path d="M14 20 L8 8 L15 6 L19 18 Z" fill="#d4a36a"/>
+          <ellipse cx="8" cy="7" rx="7" ry="4.5" fill="#e0b27b"/>
+          <circle cx="1" cy="7" r="3.4" fill="#ff2a2a" filter="url(#magicGlow)"/>
+          <path d="M11 3 L13 -6 M12 -2 L16 -4 M15 3 L19 -5" stroke="url(#goldSleigh)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <path d="M11 15 L18 19" stroke="#cc222e" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- RENO 2 (Segundo reno en paralelo) -->
+        <g class="reindeer reindeer-second" transform="translate(102, 42)">
+          <path d="M12 28 L5 43 M18 28 L15 44 M34 28 L39 43 M40 28 L47 41" stroke="#b3844d" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="26" cy="22" rx="16" ry="8" fill="#be8f56"/>
+          <path d="M14 20 L8 8 L15 6 L19 18 Z" fill="#be8f56"/>
+          <ellipse cx="8" cy="7" rx="7" ry="4.5" fill="#cfa068"/>
+          <circle cx="1.5" cy="7" r="2" fill="#3b2314"/>
+          <path d="M11 3 L13 -6 M12 -2 L16 -4 M15 3 L19 -5" stroke="url(#goldSleigh)" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        </g>
+
+        <!-- Riendas doradas -->
+        <path d="M 52 52 Q 115 68 188 60" stroke="url(#goldSleigh)" stroke-width="1.6" fill="none" opacity="0.95"/>
+        <path d="M 114 58 Q 150 68 188 60" stroke="url(#goldSleigh)" stroke-width="1.6" fill="none" opacity="0.95"/>
+
+        <!-- TRINEO REAL CON SANTA CLAUS ADENTRO -->
+        <g class="sleigh-carriage" transform="translate(172, 26)">
+          <circle cx="78" cy="36" r="16" fill="#114737" stroke="#e5b85c" stroke-width="1.5"/>
+          <rect x="70" y="18" width="9" height="9" rx="1.5" fill="#e5b85c" transform="rotate(-15 70 18)"/>
+          <rect x="80" y="20" width="8" height="8" rx="1.5" fill="#cc222e" transform="rotate(12 80 20)"/>
+
+          <circle cx="52" cy="32" r="13" fill="url(#crimsonBody)"/>
+          <circle cx="50" cy="17" r="6.5" fill="#ffd9b3"/>
+          <path d="M43 18 Q48 29 56 20 Z" fill="#ffffff"/>
+          <path d="M44 13 Q52 2 62 11 L56 14 Z" fill="#cc222e"/>
+          <rect x="43" y="12" width="14" height="3.2" rx="1.6" fill="#ffffff"/>
+          <circle cx="63" cy="11" r="2.5" fill="#ffffff"/>
+          <path d="M48 28 L20 34" stroke="#cc222e" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="18" cy="34" r="2.8" fill="#ffffff"/>
+
+          <path d="M 14 36 C 18 56, 36 60, 88 60 C 98 60, 104 46, 98 32 C 92 26, 84 36, 74 42 L 32 42 C 24 42, 20 32, 14 36 Z"
+                fill="url(#crimsonBody)" stroke="url(#goldSleigh)" stroke-width="2.5"/>
+
+          <path d="M 4 58 C 0 58, 0 68, 14 68 L 96 68 C 106 68, 110 62, 106 58"
+                stroke="url(#goldSleigh)" stroke-width="3.2" stroke-linecap="round" fill="none" filter="url(#magicGlow)"/>
+          <line x1="30" y1="60" x2="30" y2="68" stroke="url(#goldSleigh)" stroke-width="2.5"/>
+          <line x1="78" y1="60" x2="78" y2="68" stroke="url(#goldSleigh)" stroke-width="2.5"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Palacio de Cristal del Polo Norte y Bosque Nevado -->
+    <div class="winter-horizon">
+      <svg class="north-pole-skyline" viewBox="0 0 1440 220" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="mountainGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0d2f3a" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#02080d" stop-opacity="1"/>
+          </linearGradient>
+          <linearGradient id="castleGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#194d58"/>
+            <stop offset="100%" stop-color="#041017"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,220 L0,130 L180,65 L390,145 L620,55 L860,140 L1120,60 L1320,135 L1440,95 L1440,220 Z" fill="url(#mountainGrad)"/>
+        <g fill="url(#castleGrad)" stroke="rgba(229,184,92,0.35)" stroke-width="1">
+          <rect x="655" y="105" width="130" height="115"/>
+          <polygon points="650,105 720,45 790,105"/>
+          <rect x="615" y="130" width="42" height="90"/>
+          <polygon points="612,130 636,88 660,130"/>
+          <rect x="783" y="130" width="42" height="90"/>
+          <polygon points="780,130 804,88 828,130"/>
+          <rect x="682" y="122" width="12" height="22" rx="6" fill="#ffd166"/>
+          <rect x="714" y="116" width="12" height="28" rx="6" fill="#fff2c6"/>
+          <rect x="746" y="122" width="12" height="22" rx="6" fill="#ffd166"/>
+          <rect x="631" y="148" width="9" height="18" rx="4.5" fill="#ffd166"/>
+          <rect x="800" y="148" width="9" height="18" rx="4.5" fill="#ffd166"/>
+        </g>
+        <path d="M0,220 L0,175 Q360,135 720,178 T1440,168 L1440,220 Z" fill="#030c12"/>
+      </svg>
+
+      <div class="pine-tree tree-left"><span>★</span></div>
+      <div class="pine-tree tree-left-2"><span>✦</span></div>
+      <div class="pine-tree tree-right"><span>★</span></div>
+      <div class="pine-tree tree-right-2"><span>✦</span></div>
+    </div>
+  </div>
+
+  <!-- Canvas de nieve cristalina, estrellas fugaces, chispas y confeti -->
+  <canvas id="snowCanvas"></canvas>
+
+  <!-- Guirnalda superior de luces navideñas -->
+  <div class="garland-lights" id="garlandLights" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       CONTROLES DE PLAYLIST CON LÍNEA DE PROGRESO (FIJOS ARRIBA)
+       ========================================================= -->
+  <div class="audio-dock" role="region" aria-label="Controles de playlist navideña">
+    <div class="dock-controls-row">
+      <span class="music-visualizer" id="musicVisualizer" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </span>
+      <span class="track-badge" id="trackDisplay" title="Canción actual">1/4</span>
+      <button type="button" class="audio-btn" id="btnPrev" title="Canción anterior / Reiniciar">⏮️</button>
+      <button type="button" class="audio-btn" id="btnRewind" title="Retroceder 10 segundos">↺ 10s</button>
+      <button type="button" class="audio-btn" id="btnPlay" title="Reproducir música">▶️ Play</button>
+      <button type="button" class="audio-btn" id="btnPause" title="Pausar música">⏸️ Pausa</button>
+      <button type="button" class="audio-btn" id="btnForward" title="Adelantar 10 segundos">10s ↻</button>
+      <button type="button" class="audio-btn" id="btnNext" title="Siguiente canción">⏭️</button>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <button type="button" class="audio-btn" id="btnVolDown" title="Bajar volumen">🔉 -</button>
+      <span class="vol-level" id="volDisplay">45%</span>
+      <button type="button" class="audio-btn" id="btnVolUp" title="Subir volumen">🔊 +</button>
+      <button type="button" class="audio-btn mute-btn" id="btnMute" title="Silenciar / Activar música">🔇</button>
+    </div>
+
+    <div class="dock-progress-row">
+      <span class="time-label" id="currentTimeDisplay">0:00</span>
+      <input type="range" class="progress-slider" id="progressBar" min="0" max="100" value="0" step="0.1" aria-label="Progreso de la canción">
+      <span class="time-label" id="durationDisplay">0:00</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PANTALLA 1: SOBRE IMPERIAL DEL POLO NORTE
+       ========================================================= -->
+  <div class="envelope-stage" id="envelopeStage">
+    <div class="envelope-royal-badge">✦ Edson Morales &bull; Polo Norte 2026 ✦</div>
+
+    <div class="envelope-card" id="envelopeCard">
+      <div class="envelope-velvet-pattern" aria-hidden="true"></div>
+      <div class="envelope-ribbon-v" aria-hidden="true"></div>
+      <div class="envelope-ribbon-h" aria-hidden="true"></div>
+      <div class="envelope-side-flaps" aria-hidden="true"></div>
+      <div class="envelope-shimmer"></div>
+      <div class="envelope-flap"></div>
+
+      <!-- Esquineros metálicos dorados en el sobre -->
+      <span class="env-corner tl" aria-hidden="true">╔</span>
+      <span class="env-corner tr" aria-hidden="true">╗</span>
+      <span class="env-corner bl" aria-hidden="true">╚</span>
+      <span class="env-corner br" aria-hidden="true">╝</span>
+
+      <div class="envelope-stamp">
+        <span>POLO NORTE</span>
+        <strong>25 DIC</strong>
+        <span>EXPRESO ÁRTICO</span>
+      </div>
+
+      <!-- Sello Dorado Clásico con Estrella ★ -->
+      <button type="button" class="wax-seal-btn" id="openSealBtn" aria-label="Romper sello y abrir carta">
+        <span class="seal-ring"></span>
+        <span class="seal-monogram">★</span>
+      </button>
+
+      <div class="envelope-to">
+        <p>Entrega Urgente &bull; Trineo Real</p>
+        <h2>Para: Santa Claus</h2>
+      </div>
+
+      <div class="tap-hint">✦ Toca el sello dorado para abrir ✦</div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PANTALLA 2: CARTA DE NAVIDAD IMPERIAL
+       ========================================================= -->
+  <main class="letter-wrapper" id="letterWrapper">
+    <article class="letter-sheet">
+      <div class="paper-watermark" aria-hidden="true">❄</div>
+      <div class="letter-inner-border"></div>
+      <div class="letter-inner-border-second"></div>
+
+      <!-- Ornamentos arquitectónicos en las 4 esquinas -->
+      <span class="corner-ornament top-left" aria-hidden="true">❧</span>
+      <span class="corner-ornament top-right" aria-hidden="true">❧</span>
+      <span class="corner-ornament bottom-left" aria-hidden="true">❧</span>
+      <span class="corner-ornament bottom-right" aria-hidden="true">❧</span>
+
+      <!-- Botón para volver a cerrar la carta -->
+      <button type="button" class="btn-close-letter" id="closeLetterBtn" title="Guardar carta en el sobre">
+        <span>✉️</span> Cerrar Carta
+      </button>
+
+      <!-- Encabezado con sello postal -->
+      <header class="letter-header">
+        <div class="postmark-badge">
+          CORREO AÉREO ÁRTICO<br>
+          <strong>NAVIDAD 2026</strong><br>
+          PRIORIDAD MÁXIMA
+        </div>
+
+        <div class="header-ornament">
+          <span class="spin-flake">❄</span>
+          <span class="pulse-star">✦</span>
+          <span class="header-crest">👑</span>
+          <span class="pulse-star">✦</span>
+          <span class="spin-flake reverse">❄</span>
+        </div>
+        <h1 class="letter-title">Mi Carta de Navidad</h1>
+        <p class="letter-subtitle">Lista Oficial de Deseos e Ilusiones</p>
+
+        <!-- Contador regresivo en vivo hasta Navidad -->
+        <div class="countdown-banner" aria-label="Cuenta regresiva para Navidad">
+          <span class="countdown-label">⏳ Faltan para Nochebuena:</span>
+          <div class="countdown-boxes">
+            <div class="cd-box"><strong id="cdDays">00</strong><span>Días</span></div>
+            <div class="cd-box"><strong id="cdHours">00</strong><span>Hrs</span></div>
+            <div class="cd-box"><strong id="cdMins">00</strong><span>Min</span></div>
+            <div class="cd-box"><strong id="cdSecs">00</strong><span>Seg</span></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Mensaje principal con cinta de estado y capitular iluminada -->
+      <section class="intro-message">
+        <div class="wish-status-pill">✦ Registro Oficial &bull; Despacho del Polo Norte ✦</div>
+        <div class="salutation">Querido Santa Claus,</div>
+        <p class="letter-body-text">
+          Este año he trabajado muy duro, he aprendido cosas nuevas y he dado lo mejor de mí. Con mucha ilusión te comparto los regalos que más deseo encontrar debajo del árbol esta Navidad. ¡Prometo dejar galletas y leche listos para ti y tus renos!
+        </p>
+      </section>
+
+      <!-- Separador decorativo -->
+      <div class="section-divider">
+        <span>✦ Mis Deseos para esta Navidad ✦</span>
+      </div>
+
+      <!-- =========================================================
+           CUADRÍCULA DE REGALOS (HAZ CLIC EN UNA FOTO PARA AMPLIAR)
+           ========================================================= -->
+      <section class="gifts-grid">
+
+        <!-- REGALO 1 -->
+        <article class="gift-card">
+          <div class="card-spotlight"></div>
+          <div class="card-shine"></div>
+          <div class="gift-ribbon-tag">★ Top</div>
+          <div class="gift-image-frame" data-zoom="img/tenis.jpg" data-caption="Tenis de Spider-Man">
+            <img src="img/tenis.jpg" alt="Tenis de Spider-Man">
+            <span class="zoom-pill">🔍 Ver grande</span>
+          </div>
+          <div class="gift-content">
+            <span class="gift-category">Estilo & Calzado</span>
+            <h3 class="gift-title">Tenis de Spider-Man</h3>
+            <p class="gift-notes">Modelo tipo bota edición especial de Miles Morales en color negro, gris y rojo con detalles de telaraña. ¡Están geniales para usarlos todos los días!</p>
+            <div class="card-footer-ornament"><span>★ Prioridad Especial ★</span></div>
+          </div>
+        </article>
+
+        <!-- REGALO 2 -->
+        <article class="gift-card">
+          <div class="card-spotlight"></div>
+          <div class="card-shine"></div>
+          <div class="gift-ribbon-tag">✦ Favorito</div>
+          <div class="gift-image-frame" data-zoom="img/regalo2.jpg" data-caption="Efectivo">
+            <img src="img/regalo2.jpg" alt="Efectivo">
+            <span class="zoom-pill">🔍 Ver grande</span>
+          </div>
+          <div class="gift-content">
+            <span class="gift-category">Ahorro & Gustos</span>
+            <h3 class="gift-title">Efectivo</h3>
+            <p class="gift-notes">Para comprarme mis gustos, salidas y ahorrar para mis próximos gustos.</p>
+            <div class="card-footer-ornament"><span>★ Prioridad Especial ★</span></div>
+          </div>
+        </article>
+
+        <!-- REGALO 3 -->
+        <article class="gift-card">
+          <div class="card-spotlight"></div>
+          <div class="card-shine"></div>
+          <div class="gift-ribbon-tag">Construcción</div>
+          <div class="gift-image-frame" data-zoom="img/regalo3.jpg" data-caption="Halcon Milenario">
+            <img src="img/regalo3.jpg" alt="Halcon Milenario">
+            <span class="zoom-pill">🔍 Ver grande</span>
+          </div>
+          <div class="gift-content">
+            <span class="gift-category">Construcción</span>
+            <h3 class="gift-title">Halcon Milenario</h3>
+            <p class="gift-notes">Para tener un modelo a escala del Halcon Milenario.</p>
+            <div class="card-footer-ornament"><span>★ Prioridad Especial ★</span></div>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Cierre y Firma con Medallón Oficial -->
+      <footer class="letter-footer">
+        <p class="closing-line">Con mucha emoción y espíritu navideño,</p>
+        <div class="signature-name">Edson Morales</div>
+        <div class="footer-medallion" aria-hidden="true">★</div>
+        <div class="footer-seal-mini">✦ Sello Oficial del Taller de Santa &bull; Polo Norte ✦</div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Modal Lightbox para ver la foto del regalo en pantalla grande -->
+  <div class="gift-lightbox" id="giftLightbox" aria-hidden="true">
+    <div class="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar vista ampliada">✕</button>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

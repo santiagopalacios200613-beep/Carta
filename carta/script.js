@@ -422,26 +422,3 @@ function closeChristmasLetter() {
 openSealBtn?.addEventListener('pointerdown', forcePlayMusic, { passive: true });
 openSealBtn?.addEventListener('click', openChristmasLetter);
 closeLetterBtn?.addEventListener('click', closeChristmasLetter);
-
-/* =========================================================
-   6. VISTA AMPLIADA DE REGALO (LIGHTBOX)
-   ========================================================= */
-const giftLightbox = document.getElementById('giftLightbox');
-const lightboxImg = document.getElementById('lightboxImg');
-const lightboxCaption = document.getElementById('lightboxCaption');
-const lightboxClose = document.getElementById('lightboxClose');
-
-document.querySelectorAll('.gift-image-frame').forEach(frame => {
-  frame.addEventListener('click', () => {
-    if (!giftLightbox || !lightboxImg || !lightboxCaption) return;
-    lightboxImg.src = frame.dataset.zoom;
-    lightboxImg.alt = frame.dataset.caption || '';
-    lightboxCaption.textContent = frame.dataset.caption || '';
-    giftLightbox.classList.add('open');
-  });
-});
-
-lightboxClose?.addEventListener('click', () => giftLightbox?.classList.remove('open'));
-giftLightbox?.addEventListener('click', e => {
-  if (e.target === giftLightbox) giftLightbox.classList.remove('open');
-});

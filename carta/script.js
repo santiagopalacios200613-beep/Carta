@@ -200,10 +200,10 @@ function updateAudioUI() {
 
   if (btnMute) {
     if (bgMusic.muted || pct === 0) {
-      btnMute.textContent = '🔊';
+      btnMute.textContent = '🔇';
       btnMute.classList.add('muted');
     } else {
-      btnMute.textContent = '🔇';
+      btnMute.textContent = '🔊';
       btnMute.classList.remove('muted');
     }
   }
@@ -260,7 +260,7 @@ btnForward?.addEventListener('click', e => {
   updateProgressUI();
 });
 
-function startMusicFromTap() {
+function forcePlayMusic() {
   if (!bgMusic || userManuallyMuted || userManuallyPaused) return;
   ensureSrcLoaded();
   bgMusic.muted = false;
@@ -281,6 +281,10 @@ function startMusicFromTap() {
         updateAudioUI();
       });
   }
+}
+
+function startMusicFromTap() {
+  forcePlayMusic();
 }
 
 ensureSrcLoaded();
@@ -391,12 +395,20 @@ const closeLetterBtn = document.getElementById('closeLetterBtn');
 
 function openChristmasLetter() {
   if (!envelopeStage || envelopeStage.classList.contains('opened')) return;
-  startMusicFromTap();
+
+  forcePlayMusic();
+
   envelopeStage.classList.add('opened');
   if (letterWrapper) {
     letterWrapper.classList.add('visible');
   }
   window.scrollTo({ top: 0, behavior: 'auto' });
+
+  setTimeout(() => {
+    if (bgMusic && bgMusic.paused && !userManuallyPaused && !userManuallyMuted) {
+      forcePlayMusic();
+    }
+  }, 80);
 }
 
 function closeChristmasLetter() {
@@ -407,6 +419,7 @@ function closeChristmasLetter() {
   envelopeStage.classList.remove('opened');
 }
 
+openSealBtn?.addEventListener('pointerdown', forcePlayMusic, { passive: true });
 openSealBtn?.addEventListener('click', openChristmasLetter);
 closeLetterBtn?.addEventListener('click', closeChristmasLetter);
 
